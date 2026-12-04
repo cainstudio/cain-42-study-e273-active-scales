@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e273-active-scales-2026-11-25": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e273-active-scales-2026-11-25/",
+   "decision_id": "fd_3b5ed2c8de2e4ca3a597855c",
+   "ip_flagged": 0,
+   "merkle_root": "7c8157c1e97ef0aa0b74871a378309a0b16a9726a89cc6834d9c70519e25bf0b",
+   "seal_label": "OMEGA-000000231",
+   "seal_number": 231,
+   "sealed_at": "2026-11-25T13:57:17Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e273_offline.py: exit 0 \u00b7 {\"schema\": \"cain42.e273.verify.v1\", \"checks\": 49, \"passed\": 49, \"failed\": [], \"verdict\": \"ACTIVE_IDENTIFICATION_SCALES_SUPPORTED\"}"
+  }
+ }
+}
